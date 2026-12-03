@@ -125,7 +125,7 @@ I enjoy designing architecture diagrams as much as writing infrastructure code â
 
 # ðŸ“ˆ Contribution Graph
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ashutoshdeshmukh20&theme=github-compact)](https://github.com/ashutoshdeshmukh20)
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ashutoshdeshmukh20&theme=github-compact&v=2)](https://github.com/ashutoshdeshmukh20)
 
 ---
 
